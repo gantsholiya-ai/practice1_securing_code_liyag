@@ -1,3 +1,15 @@
+## My work on this project
+
+I'm using GitHub's "Securing your code with GitHub" workshop to practise application security. The original code and lab instructions belong to the workshop authors.
+
+**Goal:** find, understand and fix security vulnerabilities using GitHub Advanced Security and Dependabot.
+
+**Progress**
+- [ ] Lab 1: Explore GitHub Advanced Security features
+- [ ] Fix my first vulnerability and document it
+- [ ] Review and test a Dependabot update
+
+----------------------------------------------------------------------------------------------------
 
 <h1 align="center">Securing your code with GitHub</h1>
 
